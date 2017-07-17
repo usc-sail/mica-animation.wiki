@@ -10,9 +10,9 @@ We refer to such a list of characters specific to each movie *character dictiona
 ***
 
 
-**Why is it hard to obtain character dictionaries for movies?**  
+**Why is it hard to obtain character dictionaries for animation movies?**  
 Human face detection is the crux of character labeling methods for live action TV. Since human-characters can be uniquely identified by their faces, this method performs adequately well. 
-But, such methods developed for human faces do not work for the digital animation genre. Animated characters, though mostly anthropomorphic (having human characteristics) are not always human-like in appearance. They can be fictional animals, inanimate objects or abstract in design  
+But, such methods developed for human faces do not work for the digital animation genre. Animated characters, though mostly anthropomorphic (having human characteristics) are not always human-like in appearance. They can be fictional animals, inanimate objects or abstract in design.  
 ***
 
 **Our proposed system for animation movie character dictionaries**  
@@ -23,4 +23,5 @@ A character dictionary per movie is then generated from exemplars obtained by cl
 we were able to identify both anthropomorphic and non-anthropomorphic characters in a dataset of forty-six animation movies with varying composition and character design.
 ***
 
-In this project, we propose a novel approach to automatically discover characters that appear in an animation movie. Our proposed method is unsupervised in the sense that we do not train any aspect of our system with data from animated media content. Furthermore, we use no specific knowledge of the animators' design or the physical attributes of the animated characters, thereby ensuring that our system can scale and generalize through the whole spectrum of animated movie content.
+**Some example outputs of animation movie character dictionaries**  
+![alt text](https://drive.google.com/uc?id=0B3ydbkt5jAUyaklpLTRFYmh4M0U "Cars 2 (2011)")
