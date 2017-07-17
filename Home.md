@@ -54,7 +54,7 @@ Or using this QR code
 The database consists of the following directories *(Please see README for more details)*:  
 ![alt text](https://drive.google.com/uc?id=0B3ydbkt5jAUyTnZ2R3p0a0dLd0k "SAIL-AMCD download")  
 
-1) A list of major characters in an animation movie (*CAST*)  
-2) All detected objects in the first step of our model (*all_detected_objects*)  
-3) Our system outputs, labeled (*character_dictionaries_annotated*)  
-4) Mechanical Turk annotations used for our system evaluation (*mturk_annotation*)  
+1. A list of major characters in an animation movie (*CAST*)  
+2. All detected objects in the first step of our model (*all_detected_objects*)  
+3. Our system outputs, labeled (*character_dictionaries_annotated*)  
+4. Mechanical Turk annotations used for our system evaluation (*mturk_annotation*)  
