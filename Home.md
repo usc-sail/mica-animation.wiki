@@ -49,10 +49,10 @@ we were able to identify both anthropomorphic and non-anthropomorphic characters
 *Results from our system and movie casts used for evaluation*  
 You can download the data used in our system evaluation [**here**](http://gofile.me/33gFK/bkolBxAMx)  
 Or using this QR code  
-![alt text](https://drive.google.com/uc?id=0B3ydbkt5jAUyR2xlNFJaUTJtdjQ "SAIL AMCD QRcode")  
+![alt text](https://drive.google.com/uc?id=0B3ydbkt5jAUyR2xlNFJaUTJtdjQ "SAIL-AMCD QRcode")  
 
 The database consists of the following directories *(Please see README for more details)*:  
-![alt text](https://drive.google.com/uc?id=0B3ydbkt5jAUyTnZ2R3p0a0dLd0k "SAIL AMCD download")  
+![alt text](https://drive.google.com/uc?id=0B3ydbkt5jAUyTnZ2R3p0a0dLd0k "SAIL-AMCD download")  
 
 1) A list of major characters in an animation movie (*CAST*)  
 2) All detected objects in the first step of our model (*all_detected_objects*)  
