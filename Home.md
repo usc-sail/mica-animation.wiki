@@ -6,6 +6,8 @@
 **What are character dictionaries for movies?**  
 Automatic movie or multimedia content analysis requires audio-video diarization (i.e., *"who" appeared? and "when"*). For video diarization in particular, where the characters that appear on screen are not known, a key step is to provide a list of characters that form the *who appeared* component of the system.
 We refer to such a list of characters specific to each movie *character dictionary*.  
+***
+
 
 **Why is it hard to obtain character dictionaries for movies?**  
 Human face detection is the crux of character labeling methods for live action TV. Since human-characters can be uniquely identified by their faces, this method performs adequately well. 
