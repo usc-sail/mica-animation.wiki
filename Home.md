@@ -33,7 +33,7 @@ we were able to identify both anthropomorphic and non-anthropomorphic characters
 
 **Results**  <a name="results"></a>
 
-**Some example outputs of animation movie character dictionaries**  <a name="examples"></a>
+**Example outputs of animation movie character dictionaries**  <a name="examples"></a>
 > (Click on the images to enlarge them)  
 [![alt text](https://drive.google.com/uc?id=0B3ydbkt5jAUycVZTc3FMbzg2RFU "Cars 2 (2011)")](https://drive.google.com/uc?id=0B3ydbkt5jAUyaklpLTRFYmh4M0U)
 [![alt text](https://drive.google.com/uc?id=0B3ydbkt5jAUyNWNMNXJ3WjFGeVk "Free Birds (2014)")](https://drive.google.com/uc?id=0B3ydbkt5jAUyNHBMc2tHV2RsOVk)
