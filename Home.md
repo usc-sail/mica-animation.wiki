@@ -47,7 +47,7 @@ we were able to identify both anthropomorphic and non-anthropomorphic characters
 **SAIL Animation Movie Character Database (SAIL AMCD)**  <a name="data"></a>
 
 *Results from our system and movie casts used for evaluation*  
-You can download the data used in our system evaluation [**here**](http://QuickConnect.to/somandep/fsdownload/bkolBxAMx/)  
+You can download the data used in our system evaluation [**here**](https://128.125.20.152:5001/fsdownload/bkolBxAMx/)  
 
 The database consists of the following directories *(Please see README for more details)*:  
 ![alt text](https://drive.google.com/uc?id=0B3ydbkt5jAUyTnZ2R3p0a0dLd0k "SAIL-AMCD download")  
