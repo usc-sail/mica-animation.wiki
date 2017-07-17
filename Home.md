@@ -40,3 +40,6 @@ we were able to identify both anthropomorphic and non-anthropomorphic characters
 
 **Evaluation of the proposed system on forty-six movies**  <a name="eval"></a>
 ![alt text](https://drive.google.com/uc?id=0B3ydbkt5jAUyQ1pJYjFseEhrT0k "Performance Evaluation")
+
+**SAIL Animation Movie Character Database **  
+*Results from our system and movie casts used for evaluation*  
