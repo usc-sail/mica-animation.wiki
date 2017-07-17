@@ -28,3 +28,6 @@ we were able to identify both anthropomorphic and non-anthropomorphic characters
 [![alt text](https://drive.google.com/uc?id=0B3ydbkt5jAUyNWNMNXJ3WjFGeVk "Free Birds (2014)")](https://drive.google.com/uc?id=0B3ydbkt5jAUyNHBMc2tHV2RsOVk)
 [![alt text](https://drive.google.com/uc?id=0B3ydbkt5jAUydEo0Vzk3MVUwZjg "Frozen (2013)")](https://drive.google.com/uc?id=0B3ydbkt5jAUyWU5wSXFYTjB4Z1k)
 ***
+
+**Evaluation of the proposed system on forty-six movies**  
+![alt text](https://drive.google.com/uc?id=0B3ydbkt5jAUyQ1pJYjFseEhrT0k "Performance Evaluation")]
