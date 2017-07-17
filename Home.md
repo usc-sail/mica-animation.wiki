@@ -6,6 +6,8 @@
 3. [Results](#results)  
     i. [Example outputs](#examples)  
     ii. [System evaluation](#evals)  
+3. [Animation Movie Character Database](#data)  
+
 ***
 
 **What are character dictionaries for movies?**  <a name="char_dict"></a>
@@ -41,7 +43,16 @@ we were able to identify both anthropomorphic and non-anthropomorphic characters
 **Evaluation of the proposed system on forty-six movies**  <a name="eval"></a>
 ![alt text](https://drive.google.com/uc?id=0B3ydbkt5jAUyQ1pJYjFseEhrT0k "Performance Evaluation")
 
-**SAIL Animation Movie Character Database**  
+**SAIL Animation Movie Character Database**  <a name="data"></a>
 *Results from our system and movie casts used for evaluation*  
-You can download the data used in our system evaluation [**here**](http://gofile.me/33gFK/Anj1ABkEv)  
-Or using this QR code ![alt text](https://drive.google.com/uc?id=0B3ydbkt5jAUyR2xlNFJaUTJtdjQ)
+You can download the data used in our system evaluation [**here**](http://gofile.me/33gFK/bkolBxAMx)  
+Or using this QR code  
+![alt text](https://drive.google.com/uc?id=0B3ydbkt5jAUyR2xlNFJaUTJtdjQ "SAIL AMCD QRcode")  
+
+The database consists of the following directories *(Please see README for more details)*:  
+![alt text](https://drive.google.com/uc?id=0B3ydbkt5jAUyTnZ2R3p0a0dLd0k "SAIL AMCD download")  
+
+1) A list of major characters in an animation movie (*CAST*)  
+2) All detected objects in the first step of our model (*all_detected_objects*)  
+3) Our system outputs, labeled (*character_dictionaries_annotated*)  
+4) Mechanical Turk annotations used for our system evaluation (*mturk_annotation*)  
