@@ -24,4 +24,4 @@ we were able to identify both anthropomorphic and non-anthropomorphic characters
 ***
 
 **Some example outputs of animation movie character dictionaries**  
-![alt text](https://drive.google.com/uc?id=0B3ydbkt5jAUyaklpLTRFYmh4M0U "Cars 2 (2011)")
+![alt text](https://drive.google.com/uc?id=0B3ydbkt5jAUycVZTc3FMbzg2RFU "Cars 2 (2011)")
