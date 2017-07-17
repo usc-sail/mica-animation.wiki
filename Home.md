@@ -22,7 +22,8 @@ A character dictionary per movie is then generated from exemplars obtained by cl
 we were able to identify both anthropomorphic and non-anthropomorphic characters in a dataset of forty-six animation movies with varying composition and character design.
 ***
 
-**Some example outputs of animation movie character dictionaries**  
-[![alt text](https://drive.google.com/uc?id=0B3ydbkt5jAUycVZTc3FMbzg2RFU "Cars 2 (2011)")](www.google.com)
-![alt text](https://drive.google.com/uc?id=0B3ydbkt5jAUyNWNMNXJ3WjFGeVk "Free Birds (2014)")
-![alt text](https://drive.google.com/uc?id=0B3ydbkt5jAUydEo0Vzk3MVUwZjg "Frozen (2013)")
+**Some example outputs of animation movie character dictionaries**
+(Click on the images to enlarge them)  
+[![alt text](https://drive.google.com/uc?id=0B3ydbkt5jAUycVZTc3FMbzg2RFU "Cars 2 (2011)")](https://drive.google.com/uc?id=0B3ydbkt5jAUyaklpLTRFYmh4M0U)
+[![alt text](https://drive.google.com/uc?id=0B3ydbkt5jAUyNWNMNXJ3WjFGeVk "Free Birds (2014)")](https://drive.google.com/uc?id=)
+[![alt text](https://drive.google.com/uc?id=0B3ydbkt5jAUydEo0Vzk3MVUwZjg "Frozen (2013)")](https://drive.google.com/uc?id=)
