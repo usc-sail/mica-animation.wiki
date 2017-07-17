@@ -1,18 +1,17 @@
 ## Unsupervised Discovery of Character Dictionaries in Animation Movies
 
-![alt text](https://drive.google.com/uc?id=0B3ydbkt5jAUyLUUtc2hUWm5GdzQ "Schematic diagram of the proposed system")
-##### *Schematic diagram of the proposed system for discovery of characters in animation movies*  
-***
-
 **What are character dictionaries for movies?**  
 Automatic movie or multimedia content analysis requires audio-video diarization (i.e., *"who" appeared? and "when"*). For video diarization in particular, where the characters that appear on screen are not known, a key step is to provide a list of characters that form the *who appeared* component of the system.
 We refer to such a list of characters specific to each movie *character dictionary*.  
 ***
 
-
 **Why is it hard to obtain character dictionaries for animation movies?**  
 Human face detection is the crux of character labeling methods for live action TV. Since human-characters can be uniquely identified by their faces, this method performs adequately well. 
 But, such methods developed for human faces do not work for the digital animation genre. Animated characters, though mostly anthropomorphic (having human characteristics) are not always human-like in appearance. They can be fictional animals, inanimate objects or abstract in design.  
+***
+
+![alt text](https://drive.google.com/uc?id=0B3ydbkt5jAUyLUUtc2hUWm5GdzQ "Schematic diagram of the proposed system")
+##### *Schematic diagram of the proposed system for discovery of characters in animation movies*  
 ***
 
 **Our proposed system for animation movie character dictionaries**  
@@ -26,3 +25,4 @@ we were able to identify both anthropomorphic and non-anthropomorphic characters
 **Some example outputs of animation movie character dictionaries**  
 ![alt text](https://drive.google.com/uc?id=0B3ydbkt5jAUycVZTc3FMbzg2RFU "Cars 2 (2011)")
 ![alt text](https://drive.google.com/uc?id=0B3ydbkt5jAUydEo0Vzk3MVUwZjg "Frozen (2013)")
+![alt text](https://drive.google.com/uc?id=0B3ydbkt5jAUyNWNMNXJ3WjFGeVk "Free Birds (2014)")
