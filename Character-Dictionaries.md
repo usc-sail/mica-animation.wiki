@@ -10,11 +10,10 @@ Human face detection is the crux of character labeling methods for live action T
 But, such methods developed for human faces do not work for the digital animation genre. Animated characters, though mostly anthropomorphic (having human characteristics) are not always human-like in appearance. They can be fictional animals, inanimate objects or abstract in design.  
 ***
 
+**Our proposed system for animation movie character dictionaries**  
 ![alt text](https://drive.google.com/uc?id=0B3ydbkt5jAUyLUUtc2hUWm5GdzQ "Schematic diagram of the proposed system")
 ##### *Schematic diagram of the proposed system for discovery of characters in animation movies*  
-***
 
-**Our proposed system for animation movie character dictionaries**  
 We propose an unsupervised approach which requires no prior information about the characters in a movie. 
 We first use a deep neural network based object detector that is trained on natural photographs to identify a set of initial character candidates.
 These candidates are further pruned using saliency constraints and object tracking.
