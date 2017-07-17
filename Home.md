@@ -44,7 +44,7 @@ we were able to identify both anthropomorphic and non-anthropomorphic characters
 ![alt text](https://drive.google.com/uc?id=0B3ydbkt5jAUyQ1pJYjFseEhrT0k "Performance Evaluation")
 ***
 
-**SAIL Animation Movie Character Database**  <a name="data"></a>
+**SAIL Animation Movie Character Database (SAIL AMCD)**  <a name="data"></a>
 
 *Results from our system and movie casts used for evaluation*  
 You can download the data used in our system evaluation [**here**](http://gofile.me/33gFK/bkolBxAMx)  
