@@ -47,7 +47,9 @@ we were able to identify both anthropomorphic and non-anthropomorphic characters
 **SAIL Animation Movie Character Database (SAIL AMCD)**  <a name="data"></a>
 
 *Results from our system and movie casts used for evaluation*  
-You can download the data used in our system evaluation [**here**](https://128.125.20.152:5001/sharing/khXraiWim)  
+Instructions to download the data:  
+First, fill out this [Google form](https://docs.google.com/forms/d/e/1FAIpQLSdrqlSnjxoWJiCJ7NfwIkFPasFWI9My58Gns1ayc8R7VagL6A/viewform) with the required information to receive the password.  
+Then, use the password download the data at this [link](https://128.125.20.152:5001/sharing/khXraiWim) for the outputs and annotations used in the system evaluation of the paper  
 
 The database consists of the following directories *(Please see README for more details)*:  
 ![alt text](https://drive.google.com/uc?id=0B3ydbkt5jAUyTnZ2R3p0a0dLd0k "SAIL-AMCD download")  
@@ -56,3 +58,5 @@ The database consists of the following directories *(Please see README for more 
 2. All detected objects in the first step of our model (*all_detected_objects*)  
 3. Our system outputs, labeled (*character_dictionaries_annotated*)  
 4. Mechanical Turk annotations used for our system evaluation (*mturk_annotation*)  
+5. All objects detected in movie frames (bounding boxes, confidence and other info) in the form of json files (*multibox_outputs*)  
+6. Outputs from our local tracking algorithm with objects initialized from the previous step (*local_tracking_outputs*)  
