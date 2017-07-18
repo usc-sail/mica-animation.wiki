@@ -49,7 +49,7 @@ we were able to identify both anthropomorphic and non-anthropomorphic characters
 *Results from our system and movie casts used for evaluation*  
 Instructions to download the data:  
 First, fill out this [Google form](https://docs.google.com/forms/d/e/1FAIpQLSdrqlSnjxoWJiCJ7NfwIkFPasFWI9My58Gns1ayc8R7VagL6A/viewform) with the required information to receive the password.  
-Then, use the password download the data at this [link](https://128.125.20.152:5001/sharing/khXraiWim) for the outputs and annotations used in the system evaluation of the paper  
+Then, use the password to download the data at this [link](https://128.125.20.152:5001/sharing/khXraiWim) for the outputs and annotations used in the system evaluation of the paper  
 
 The database consists of the following directories *(Please see README for more details)*:  
 ![alt text](https://drive.google.com/uc?id=0B3ydbkt5jAUyTnZ2R3p0a0dLd0k "SAIL-AMCD download")  
