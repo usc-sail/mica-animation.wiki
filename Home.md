@@ -52,7 +52,7 @@ First, fill out this [Google form](https://docs.google.com/forms/d/e/1FAIpQLSdrq
 Then, use the password to download the data at this [link](https://128.125.20.152:5001/sharing/khXraiWim) for the outputs and annotations used in the system evaluation of the paper  
 
 The database consists of the following directories *(Please see README for more details)*:  
-![alt text](https://drive.google.com/uc?id=0B3ydbkt5jAUyTnZ2R3p0a0dLd0k "SAIL-AMCD download")  
+![alt text](https://drive.google.com/uc?export=view&id=0B3ydbkt5jAUyTnZ2R3p0a0dLd0k "SAIL-AMCD download")  
 
 1. A list of major characters in an animation movie (*CAST*)  
 2. All detected objects in the first step of our model (*all_detected_objects*)  
